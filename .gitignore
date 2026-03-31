@@ -1,0 +1,5 @@
+ride_booking.db
+__pycache__/
+*.pyc
+.env
+full_outputs/
